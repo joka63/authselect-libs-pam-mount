@@ -71,8 +71,7 @@ exit 0
 
 %changelog
 * Fri Dec 18 2026 joka63 <JoKatzer@gmx.de> 1.8.0-1
-- doc: Update installation instructions for Fedora 43
-  (joka63@users.noreply.github.com)
+- feat: added option with-pam-oo7 to support unlocking OO7 keyring for GNOME on Fedora 45
 
 * Sun Jun 01 2025 joka63 <JoKatzer@gmx.de> 1.5.0-5
 - doc(README): Added package installation instructions and a use case

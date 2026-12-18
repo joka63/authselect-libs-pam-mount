@@ -1,8 +1,8 @@
 %global srcname authselect-libs-pam-mount
 
 Name:           authselect-libs-pam-mount
-Version:        1.5.0
-Release:        5%{?dist}
+Version:        1.8.0
+Release:        1%{?dist}
 Summary:        Provides extended local authselect profile to support pam_mount
 Url:            https://github.com/joka63/%{srcname}
 Source0:        %{name}-%{version}.tar.gz
@@ -70,6 +70,10 @@ fi
 exit 0
 
 %changelog
+* Fri Dec 18 2026 joka63 <JoKatzer@gmx.de> 1.8.0-1
+- doc: Update installation instructions for Fedora 43
+  (joka63@users.noreply.github.com)
+
 * Sun Jun 01 2025 joka63 <JoKatzer@gmx.de> 1.5.0-5
 - doc(README): Added package installation instructions and a use case
   (JoKatzer@gmx.de)

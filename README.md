@@ -61,6 +61,14 @@ authselect select xlocal with-silent-lastlog with-mdns4 with-fingerprint with-pa
 ```
 This selects the new profile "xlocal" with all features previously enabled for profile "local" and the feature "with-pam-mount" which adds support for pam_mount. 
 
+In order to unlock your keyring on a GNOME dektop session, you need to add
+the option `with-pam-gnome-keyring` until Fedora 44 or `with-pam-oo7` from Fedora 45 onwards when selecting the authselect profile, e.g.:
+
+```bash
+authselect select xlocal with-silent-lastlog with-mdns4 with-pam-mount with-pam-oo7
+```
+
+
 ## Use Case: LUKS Encrypted Home Directory on Fedora
 
 ### Preliminaries
